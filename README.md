@@ -1,5 +1,7 @@
 # Confetti.exe
 
+# yo btw this is made entirely by codex, this was just for fun. the below readme is directly from gpt 6.3 astra
+
 Run this command from the project directory and open [localhost:8000](http://localhost:8000).
 
 ```sh
