@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Confetti.exe</title>
+    <link rel="icon" href="assets/cap.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="wallpaper"></div>
+    <div id="stars"></div>
+    <div id="launch">
+      <button id="pop" aria-label="Pop confetti">
+        <img src="assets/base.png" alt="" /><img class="cap" src="assets/cap.png" alt="" />
+      </button>
+      <div class="hint"><kbd>SPACE</kbd> to pop</div>
+    </div>
+    <canvas id="scene"></canvas>
+    <div id="brush"></div>
+    <img hidden id="scenePointer" alt="" draggable="false" width="64" height="64" />
+    <header>
+      <strong><i data-icon="party"></i>Confetti.exe</strong>
+      <nav></nav>
+      <div id="tray">
+        <button id="capture" hidden>Capture mouse</button>
+        <button id="engine" title="Renderer settings"><b></b><span>Starting</span></button>
+        <div class="sep"></div>
+        <button id="sound" title="Toggle sound" data-icon="sound"></button
+        ><button id="full" title="Fullscreen" data-icon="full"></button><time></time>
+      </div>
+    </header>
+    <main></main>
+    <div class="raised" id="dock">
+      <div class="grip" title="Drag toolbar"></div>
+      <button id="pause" title="Pause (P)"><i data-icon="pause"></i><span>Pause</span></button>
+      <button id="clear" title="Clear all confetti (C)"><i data-icon="bin"></i>Clear</button>
+      <div class="sep"></div>
+      <select id="speed" aria-label="Simulation speed" title="Time scale">
+        <option>0.1×</option>
+        <option>0.25×</option>
+        <option>0.5×</option>
+        <option selected>1×</option>
+        <option>1.5×</option>
+        <option>2×</option>
+      </select>
+      <div class="sep"></div>
+      <button id="snap" title="Save scene as PNG" data-icon="camera"></button>
+      <button id="hide" title="Hide controls (H)" data-icon="eye"></button>
+      <button id="fold" title="Collapse toolbar">−</button>
+    </div>
+    <div id="toast" role="status"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
